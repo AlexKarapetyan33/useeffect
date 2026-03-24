@@ -1,5 +1,5 @@
-import { Photos } from "./Photos/Photos";
+import { Albums } from "./Albums/Albums";
 import { Posts } from "./Posts/Posts";
 import { Comments } from "./Comments/Comments";
 
-export {Comments, Posts, Photos}
+export {Comments, Posts, Albums}

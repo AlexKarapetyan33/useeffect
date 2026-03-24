@@ -5,7 +5,7 @@ export const Nav = () => {
     <>
         <nav>
             <NavLink to={'/posts'}>Posts</NavLink>
-            <NavLink to={'/photos'}>Photos</NavLink>
+            <NavLink to={'/albums'}>Albums</NavLink>
         </nav>
     </>
   )
